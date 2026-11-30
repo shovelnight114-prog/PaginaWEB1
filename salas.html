@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recorridos y galerías | Museo de la Calistenia</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+        <div class="contenedor barra">
+            <a class="marca" href="index.html">
+                <span class="simbolo" aria-hidden="true"></span>
+                <span>Museo de la<br>Calistenia</span>
+            </a>
+            <nav aria-label="Navegación principal">
+                <a href="index.html#recorridos">Exposiciones</a>
+                <a href="#galerias">Galerías</a>
+                <a href="index.html#visita">Visita</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="indice" aria-labelledby="titulo">
+            <div class="contenedor">
+                <h1 id="titulo">Las salas</h1>
+                <p>Explora las exposiciones o entra directamente a su galería.</p>
+                <nav aria-label="Exposiciones">
+                    <a href="#origenes">Orígenes</a>
+                    <a href="#street-workout">Street Workout</a>
+                    <a href="#movimientos">Biomecánica</a>
+                    <a href="#spots">Spots</a>
+                    <a href="#cultura">Equipamiento</a>
+                    <a href="#competencias">Competencias</a>
+                </nav>
+                <h2 class="subtitulo" id="galerias">Galerías</h2>
+                <nav aria-labelledby="galerias">
+                    <a href="#galeria-origenes">Orígenes</a>
+                    <a href="#galeria-street">Street Workout</a>
+                    <a href="#galeria-movimientos">Biomecánica</a>
+                    <a href="#galeria-spots">Spots</a>
+                    <a href="#galeria-cultura">Equipamiento</a>
+                    <a href="#galeria-competencias">Competencias</a>
+                </nav>
+            </div>
+        </section>
+
+        <div class="contenedor">
+            <section class="sala" id="origenes" aria-labelledby="titulo-origenes">
+                <p class="etiqueta">Historia</p>
+                <h2 id="titulo-origenes">Sala de los Orígenes</h2>
+                <p class="intro">La palabra calistenia reúne las ideas griegas de belleza y fuerza. Esta sala explora dos momentos en los que el ejercicio corporal se convirtió en parte de la educación física.</p>
+                <a href="#galeria-origenes">Ver la galería de Orígenes</a>
+                <div class="columnas">
+                    <article>
+                        <h3>Grecia antigua y Esparta</h3>
+                        <p>La palestra era un espacio de práctica, asociado en particular con la lucha. Los gimnasios también servían como lugares de formación. En Esparta, el ejercicio era parte de una educación cívica orientada a la disciplina y a la preparación militar.</p>
+                        <a href="https://www.metmuseum.org/en/essays/athletics-in-ancient-greece">Atletismo griego en el Met</a>
+                    </article>
+                    <article>
+                        <h3>Jahn y la gimnasia del siglo XIX</h3>
+                        <p>Friedrich Ludwig Jahn organizó un campo de gimnasia en Berlín en 1811 y se le atribuye el desarrollo de aparatos como las barras paralelas y la barra fija. Los manuales ilustrados permitieron enseñar los ejercicios y describir el equipo.</p>
+                        <a href="https://www.britannica.com/biography/Friedrich-Ludwig-Jahn">Biografía de Jahn</a>
+                    </article>
+                </div>
+                <div class="galeria" id="galeria-origenes">
+                    <h3>Galería de Orígenes</h3>
+                    <div class="columnas">
+                        <figure><img class="foto-completa" src="imagenes/origenes.webp" alt="Ruinas de la palestra con columnas de piedra" loading="lazy"><figcaption><strong>La palestra.</strong> Recreación ilustrada de un espacio de entrenamiento clásico.</figcaption></figure>
+                        <figure><img src="imagenes/jahn.webp" alt="Grabado de barras y aparatos de gimnasia de madera" loading="lazy"><figcaption><strong>Gimnasia con aparatos.</strong> Ilustración inspirada en láminas del siglo XIX. <a href="https://www.digitale-sammlungen.de/de/details/bsb10431619">Consultar el manual de Jahn y Eiselen de 1816</a>.</figcaption></figure>
+                    </div>
+                </div>
+                <a class="volver" href="#contenido">Volver al índice</a>
+            </section>
+
+            <section class="sala" id="street-workout" aria-labelledby="titulo-street">
+                <p class="etiqueta">Archivo</p>
+                <h2 id="titulo-street">Street Workout Moderno</h2>
+                <p class="intro">Los parques y los primeros videos en internet ayudaron a convertir una práctica local en una escena internacional.</p>
+                <a href="#galeria-street">Ver la galería de Street Workout</a>
+                <h3>Línea del tiempo</h3>
+                <ol class="linea-tiempo">
+                    <li><a href="#parques-ny">Años 2000 · Parques</a></li>
+                    <li><a href="#mundial-2011">2011 · Mundial</a></li>
+                    <li><a href="#circuitos">Expansión · Circuitos</a></li>
+                </ol>
+                <div class="fichas">
+                    <article class="ficha" id="parques-ny">
+                        <h4>Parques de Nueva York</h4>
+                        <p>Los parques de barrios como Brooklyn y el Bronx forman parte de la historia urbana de la disciplina. Los relatos sobre entrenamiento en prisiones son otro hilo de esta historia y requieren testimonios concretos para vincularlos con equipos o lugares.</p>
+                    </article>
+                    <article class="ficha" id="mundial-2011">
+                        <h4>Mundial de 2011</h4>
+                        <p>El archivo de la WSWCF registra pruebas de freestyle y fuerza en Letonia. Competidores de distintos países compartieron una misma plataforma.</p>
+                        <a href="https://wswcf.org/competitions_archive/world-championship-2011/">Consultar el archivo</a><br>
+                        <a href="https://www.youtube.com/watch?v=JJoG9gVL0-0">Ver el video del Mundial de 2011</a>
+                    </article>
+                    <article class="ficha" id="circuitos">
+                        <h4>Escena internacional</h4>
+                        <p>Los videos permitieron compartir rutinas, estáticos y combinaciones. En paralelo, las competencias organizaron la práctica en pruebas con reglas propias.</p>
+                    </article>
+                </div>
+
+                <h3>Archivo de leyendas</h3>
+                <div class="fichas">
+                    <article class="ficha">
+                        <h4>Hannibal For King</h4>
+                        <p>En este video de 2011 muestra dominadas, fondos y flexiones.</p>
+                        <a href="https://www.youtube.com/watch?v=Wy7-SO7TsoE">Ver video de Barstarzz</a>
+                    </article>
+                    <article class="ficha">
+                        <h4>Zef Zakaveli</h4>
+                        <p>Referente de los Bar-barians y de las rutinas de fuerza y resistencia en barras.</p>
+                        <a href="https://www.youtube.com/results?search_query=Zef+Zakaveli+Bar-barians+workout">Buscar su archivo en video</a>
+                    </article>
+                    <article class="ficha">
+                        <h4>Frank Medrano</h4>
+                        <p>Su archivo en video reúne rutinas de peso corporal y demostraciones de control.</p>
+                        <a href="https://www.youtube.com/watch?v=RFPsvF3UOdo">Ver su demostración en video</a>
+                    </article>
+                </div>
+                <div class="galeria" id="galeria-street">
+                    <h3>Galería de Street Workout</h3>
+                    <div class="columnas">
+                        <figure><img class="foto-completa" src="imagenes/comunidad-insurgentes.webp" alt="Personas entrenando en las Barras Insurgentes, en la Ciudad de México" loading="lazy"><figcaption>Comunidad Barras Insurgentes CDMX</figcaption></figure>
+                        <figure><img class="foto-completa" src="imagenes/barras-insurgentes-galeria.webp" alt="Estructuras de barras públicas en una plaza de Insurgentes" loading="lazy"><figcaption><strong>Barras públicas.</strong> Barras Insurgentes CDMX</figcaption></figure>
+                    </div>
+                </div>
+                <a class="volver" href="#contenido">Volver al índice</a>
+            </section>
+
+            <section class="sala" id="movimientos" aria-labelledby="titulo-movimientos">
+                <p class="etiqueta">Cuerpo</p>
+                <h2 id="titulo-movimientos">Movimientos y Biomecánica</h2>
+                <p class="intro">Tres posiciones estáticas con distintos puntos de apoyo. Las láminas señalan zonas musculares principales de manera esquemática. Su esfuerzo relativo cambia con la técnica y con el atleta.</p>
+                <a href="#galeria-movimientos">Ver las láminas de movimientos</a>
+
+                <div class="galeria" id="galeria-movimientos">
+                    <h3>Galería de movimientos</h3>
+                    <div class="cuadricula">
+                        <figure>
+                            <img class="lamina-anatomica" src="imagenes/planche.webp" alt="Diagrama de cuerpo horizontal boca abajo sostenido sobre las manos" loading="lazy">
+                            <figcaption>
+                                <p><strong>Ejecución biomecánica de la Full Planche.</strong> El atleta sostiene todo su peso corporal de forma paralela al suelo apoyado únicamente en las manos, desplazando los hombros hacia adelante para alinear el centro de gravedad y exigiendo una contracción máxima del deltoides anterior, el pecho, el bíceps braquial y el core.</p>
+                                <p><strong>Nivel de dificultad.</strong> Extremo (élite). Suele tomar entre 2 y 5 años de entrenamiento específico. La desventaja mecánica es máxima porque el punto de apoyo está muy lejos del centro de masa del cuerpo.</p>
+                            </figcaption>
+                        </figure>
+                        <figure>
+                            <img class="lamina-anatomica" src="imagenes/lever.webp" alt="Diagrama de cuerpo horizontal boca arriba suspendido de una barra" loading="lazy">
+                            <figcaption>
+                                <p><strong>Alineación anatómica en el Front Lever.</strong> Suspendido de una barra fija con los brazos completamente extendidos y en agarre prono, el cuerpo se mantiene horizontal boca arriba gracias a la tracción isométrica del dorsal ancho, el redondo mayor, los romboides y la pared abdominal.</p>
+                                <p><strong>Nivel de dificultad.</strong> Avanzado. Requiere de 1 a 2 años de práctica constante. Aunque la palanca es igual de larga que en la planche, los músculos de tracción (espalda) son naturalmente más grandes y fuertes que los del hombro anterior, lo que lo hace más accesible.</p>
+                            </figcaption>
+                        </figure>
+                        <figure>
+                            <img class="lamina-anatomica" src="imagenes/bandera.webp" alt="Diagrama de cuerpo horizontal sujeto a un poste vertical" loading="lazy">
+                            <figcaption>
+                                <p><strong>Bandera Humana (Human Flag).</strong> Sujeto a un poste vertical, el brazo superior ejerce una tracción con el dorsal ancho mientras el brazo inferior realiza un empuje con el deltoides y el tríceps, permitiendo que los oblicuos estabilicen el tronco en horizontal.</p>
+                                <p><strong>Nivel de dificultad.</strong> Intermedio a avanzado. Toma entre 6 meses y 1 año y medio. Al combinar un brazo que jala y otro que empuja con una base de apoyo más amplia en el poste, la carga se distribuye mejor que en los otros dos ejercicios.</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <h3>Vitrina de récords</h3>
+                <p>Las marcas se leen por categoría. Un minuto de repeticiones, un intento con lastre y una posición sostenida miden cosas distintas.</p>
+                <div class="fichas">
+                    <article class="ficha">
+                        <h4>90 dominadas en 1 minuto</h4>
+                        <p>Yutaro Matsuta · Categoría masculina · 10 de abril de 2026.</p>
+                        <a href="https://www.guinnessworldrecords.com/world-records/most-pull-ups-in-one-minute">Ficha de Guinness World Records</a>
+                    </article>
+                    <article class="ficha">
+                        <h4>80 fondos en 1 minuto</h4>
+                        <p>Ruslan Fatakhov · Paralelas con 60 lb de lastre · 28 de julio de 2023.</p>
+                        <a href="https://www.guinnessworldrecords.com/world-records/113463-most-parallel-bar-dips-in-one-minute-with-a-60-lb-pack">Ficha de Guinness World Records</a>
+                    </article>
+                    <article class="ficha">
+                        <h4>1 min 5.71 s en bandera humana</h4>
+                        <p>Wang Zhonghua · Categoría masculina · 15 de agosto de 2011.</p>
+                        <a href="https://www.guinnessworldrecords.com/world-records/longest-duration-to-maintain-a-human-flag">Ficha de Guinness World Records</a>
+                    </article>
+                </div>
+                <h3>Full Planche y el cronómetro</h3>
+                <p>Para comparar intentos hace falta el mismo criterio de inicio y fin, además de una postura equivalente. <a href="https://www.youtube.com/watch?v=8v1CSuRovTo">Ver un intento documentado en video</a>.</p>
+                <a class="volver" href="#contenido">Volver al índice</a>
+            </section>
+
+            <section class="sala spots" id="spots" aria-labelledby="titulo-spots">
+                <p class="etiqueta">Geografía</p>
+                <h2 id="titulo-spots">Mapa Mundial de Spots Icónicos</h2>
+                <p class="intro">Selecciona una región del mapa para saltar a su ficha. El recorrido empieza en Norteamérica, con cuatro lugares en tres regiones.</p>
+                <a href="#galeria-spots">Ver la galería de spots</a>
+                <figure class="mapa">
+                    <div class="mapa-fondo">
+                        <img src="imagenes/mapa.png" alt="Mapa mundial con una selección de spots en Norteamérica" width="960" height="440" loading="lazy">
+                        <a class="marcador california" href="#muscle-beach" aria-label="California: Original Muscle Beach">1</a>
+                        <a class="marcador nueva-york" href="#tompkins" aria-label="Nueva York: Tompkins Square Park">2</a>
+                        <a class="marcador mexico" href="#capitulo-cdmx" aria-label="Ciudad de México: Chapultepec e Insurgentes">3</a>
+                    </div>
+                    <figcaption>1. California · 2. Nueva York · 3. Ciudad de México</figcaption>
+                </figure>
+                <div class="galeria" id="galeria-spots">
+                    <h3>Galería de spots</h3>
+                    <div class="cuadricula">
+                        <figure id="muscle-beach">
+                            <img class="foto-completa" src="imagenes/california.webp" alt="Barras y anillas en Original Muscle Beach, Santa Mónica" loading="lazy">
+                            <figcaption><strong>Original Muscle Beach · Santa Mónica.</strong> El espacio junto al muelle atrajo a acróbatas y gimnastas.</figcaption>
+                        </figure>
+                        <figure id="tompkins">
+                            <img class="foto-completa" src="imagenes/tompkins.webp" alt="Barras azules y personas haciendo ejercicio en Tompkins Square Park" loading="lazy">
+                            <figcaption>El parque del East Village cuenta con equipamiento público de ejercicio.</figcaption>
+                        </figure>
+                        <figure id="capitulo-cdmx">
+                            <img class="foto-completa" src="imagenes/chapultepec.webp" alt="Estructuras de ejercicio entre árboles en las Barras de Chapultepec" loading="lazy">
+                            <figcaption><strong>Barras de Chapultepec · CDMX</strong></figcaption>
+                        </figure>
+                        <figure>
+                            <img class="foto-completa" src="imagenes/insurgentes.webp" alt="Barras de Insurgentes al aire libre, con edificios al fondo" loading="lazy">
+                            <figcaption><strong>Barras de Insurgentes · CDMX</strong></figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <a class="volver" href="#contenido">Volver al índice</a>
+            </section>
+
+            <section class="sala" id="cultura" aria-labelledby="titulo-cultura">
+                <p class="etiqueta">Comunidad</p>
+                <h2 id="titulo-cultura">Equipamiento y Cultura</h2>
+                <p class="intro">Una barra pública permite compartir espacio y técnica. En competencia, la altura, el agarre y la superficie de los aparatos cambian cómo se prepara y compara un intento.</p>
+                <a href="#galeria-cultura">Ver la galería de Equipamiento y Cultura</a>
+                <div class="columnas">
+                    <article>
+                        <h3>De la madera a las paralelas</h3>
+                        <p>La sala reúne aparatos de madera, acero expuesto a la intemperie y equipo portátil. El magnesio ayuda con el agarre y las muñequeras pueden dar soporte durante ejercicios de apoyo.</p>
+                    </article>
+                    <article>
+                        <h3>Cultura urbana</h3>
+                        <p>Las sesiones colectivas, la música y la fotografía de calle dan identidad a los grupos. También hay comunidades que ofrecen a jóvenes espacios para entrenar, asumir responsabilidades y conocer a otros practicantes.</p>
+                    </article>
+                </div>
+                <div class="galeria" id="galeria-cultura">
+                    <h3>Galería de equipamiento</h3>
+                    <div class="columnas">
+                        <figure><img src="imagenes/barras.webp" alt="Barras de metal instaladas en el exterior" loading="lazy"><figcaption><strong>Equipamiento público.</strong> Barra fija de acero para entrenamiento al aire libre.</figcaption></figure>
+                        <figure><img src="imagenes/equipo.webp" alt="Magnesio, muñequeras y paralelas de madera" loading="lazy"><figcaption><strong>Equipo portátil.</strong> Paralelas bajas y accesorios para agarre y apoyo.</figcaption></figure>
+                    </div>
+                </div>
+                <a class="volver" href="#contenido">Volver al índice</a>
+            </section>
+
+            <section class="sala" id="competencias" aria-labelledby="titulo-competencias">
+                <p class="etiqueta">Deporte</p>
+                <h2 id="titulo-competencias">Competencias de México y del Mundo</h2>
+                <p class="intro">En resistencia cuentan las repeticiones válidas bajo un estándar. En freestyle se evalúa la ejecución de una presentación, con criterios que varían por evento.</p>
+                <a href="#galeria-competencias">Ver la galería de competencias</a>
+                <h3>México</h3>
+                <div class="fichas">
+                    <article class="ficha">
+                        <h4>CaliFest</h4>
+                        <p>Encuentro de fuerza y resistencia. Su edición de 2026 se celebró en Querétaro.</p>
+                        <p><strong>Bolsa de premios.</strong> En su edición de 2026 superó los $100,000 MXN repartidos entre sus distintas categorías.</p>
+                        <p><strong>Premios principales.</strong> Los campeones de las categorías Élite Varonil y Élite Femenil recibieron $25,000 MXN cada uno, además de trofeo, medalla y artículos de los patrocinadores.</p>
+                    </article>
+                    <article class="ficha">
+                        <h4>32 Aztecas</h4>
+                        <p>Competencia de calistenia en México que reúne a atletas destacados de distintas partes del país en enfrentamientos directos (1 vs. 1) hasta llegar a la final.</p>
+                        <p><strong>Premios principales.</strong> El único campeón de la competencia recibe $100,000 pesos, además de un cinturón.</p>
+                    </article>
+                    <article class="ficha">
+                        <h4>Repvolution</h4>
+                        <p>El evento se desarrolla a través de exigentes etapas eliminatorias que incluyen clasificatorias, semifinales y finales.</p>
+                        <p>Repvolution ofrece premios en efectivo de primer lugar que van desde los $6,000 MXN hasta los $50,000 MXN, dependiendo de la categoría (Amateur, Femenil, Semiélite y Élite).</p>
+                    </article>
+                    <article class="ficha">
+                        <h4>BSG Acapulco</h4>
+                        <p>Competencia de fuerza y resistencia.</p>
+                        <p><strong>Premios en efectivo.</strong> En sus ediciones anteriores (ramas varonil y femenil), los premios principales anunciados han sido de $10,000 MXN para el primer lugar, $5,000 MXN para el segundo lugar y $3,000 MXN para el tercero.</p>
+                    </article>
+                    <article class="ficha">
+                        <h4>Desert Battles</h4>
+                        <p>Evento celebrado en Hermosillo, Sonora, con torneos de resistencia y freestyle.</p>
+                        <p><strong>Bolsa de premios.</strong> Reparte más de $400,000 MXN en efectivo en total, posicionándose como la bolsa de premios más grande del mundo en la disciplina de calistenia y street workout.</p>
+                    </article>
+                </div>
+                <h3>Escena internacional</h3>
+                <div class="fichas">
+                    <article class="ficha"><h4>Calisthenics World Championship</h4><p>El campeonato mundial de la WSWCF permite comparar ediciones y resultados a lo largo de los años.</p></article>
+                    <article class="ficha"><h4>World Bar Games</h4><p>Certamen del circuito internacional listado por la WSWCF.</p></article>
+                </div>
+                <div class="galeria" id="galeria-competencias">
+                    <h3>Galería de competencias</h3>
+                    <div class="cuadricula">
+                        <figure>
+                            <img class="foto-completa" src="imagenes/eduardo-larosa.webp" alt="Eduardo Larosa en la premiación de 32 Aztecas" loading="lazy">
+                            <figcaption><strong>Eduardo Larosa.</strong> Campeón de 32 Aztecas 2026.</figcaption>
+                        </figure>
+                        <figure>
+                            <img class="foto-completa" src="imagenes/podio-califest.webp" alt="Tres competidoras en el podio de CaliFest" loading="lazy">
+                            <figcaption><strong>Podio de CaliFest 2026.</strong> Categoría Femenil Avanzadas.</figcaption>
+                        </figure>
+                        <figure>
+                            <img class="foto-completa" src="imagenes/tony-gastelum.webp" alt="Tony Gastelum posando con sus cinturones de campeón" loading="lazy">
+                            <figcaption><strong>Tony Gastelum (Antonio Gastelum).</strong> Seis veces campeón mundial de calistenia en freestyle. Primer atleta de calistenia en la historia en lograr seis campeonatos mundiales.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <a class="volver" href="#contenido">Volver al índice</a>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="contenedor pie">
+            <p>Museo de la Calistenia</p>
+            <a href="index.html">Volver a la portada</a>
+        </div>
+    </footer>
+</body>
+</html>
